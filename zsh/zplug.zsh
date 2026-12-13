@@ -26,6 +26,7 @@ zplug "desyncr/auto-ls"                         # auto list
 zplug "jimhester/per-directory-history"
 if zplug check "jimhester/per-directory-history"; then
     HISTORY_BASE="${HOME}/.zsh_histories"
+    HISTFILE="${HISTORY_BASE}/.global_history"
     SAVEHIST=65535
 fi
 
